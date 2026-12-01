@@ -1,5 +1,11 @@
 # Solar + STEM AI — Sustainable Education Technology Prototype
 
+## Scientific abstract
+
+**Scope and maturity:** Sustainable education technology · product prototype.
+
+Explores the intersection of solar-energy availability and digital STEM learning through a web interface. Energy balance, storage dynamics, and learning-state models frame future investigation; the current artifact implements the interface, not a validated intervention or measured educational impact.
+
 <p align="center"><img src="public/readme/solar-stem-system.svg" width="100%" alt="Solar energy, learning and validation system" /></p>
 
 This is a **Next.js / React / TypeScript product prototype**. The figure separates three different systems that must not be conflated: **energy availability, digital-learning interaction and empirical impact inference**.
