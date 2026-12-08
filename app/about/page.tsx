@@ -22,14 +22,14 @@ const milestones = [
   },
   {
     year: "2024",
-    title: "First Deployment",
-    description: "250+ solar lamps distributed to rural communities in Benin, immediate impact on study hours",
+    title: "Lamp distribution concept",
+    description: "Historical prototype description: 250+ lamps; distribution and study-hour claims are unverified here.",
     icon: Users,
   },
   {
     year: "2024",
-    title: "AI Prototype Launch",
-    description: "20+ students begin beta testing AI-powered STEM tutoring system with positive feedback",
+    title: "AI tutoring concept",
+    description: "Historical prototype description: 20+ testers; participation and feedback are unverified here.",
     icon: GraduationCap,
   },
   {
@@ -134,9 +134,7 @@ export default function AboutPage() {
                   by lack of basic infrastructure like reliable lighting and access to quality STEM education.
                 </p>
                 <p>
-                  Today, with 250+ solar lamps already distributed and 20+ students testing our AI tutoring prototype,
-                  we're proving that innovative technology can create lasting change when it's designed with community
-                  needs at its heart.
+                  The prototype explores solar lighting and STEM tutoring. Distribution, participation and lasting educational outcomes require documented evidence.
                 </p>
               </div>
             </div>
@@ -172,9 +170,9 @@ export default function AboutPage() {
             <Badge variant="outline" className="mb-4">
               Our Journey
             </Badge>
-            <h2 className="text-3xl lg:text-4xl font-display font-bold mb-6">Milestones & Impact</h2>
+            <h2 className="text-3xl lg:text-4xl font-display font-bold mb-6">Project concepts and targets</h2>
             <p className="text-xl text-muted-foreground max-w-3xl mx-auto">
-              From concept to reality, tracking our progress in transforming education across rural Africa
+              Historical project descriptions and prospective objectives; not a verified impact record.
             </p>
           </div>
 
