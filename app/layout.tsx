@@ -58,7 +58,7 @@ export const metadata: Metadata = {
     url: "/",
     title: "Solar STEM AI - Lighting the Path to Learning",
     description:
-      "Providing solar lamps and AI-powered STEM tutoring to rural students in sub-Saharan Africa. 250+ lamps distributed, 20+ AI tutor beta testers, transforming education in rural communities.",
+      "Prototype for solar lighting and STEM tutoring in rural communities; field outcomes remain unverified.",
     siteName: "Solar STEM AI",
     images: [
       {
@@ -79,7 +79,7 @@ export const metadata: Metadata = {
     card: "summary_large_image",
     title: "Solar STEM AI - Lighting the Path to Learning",
     description:
-      "Providing solar lamps and AI-powered STEM tutoring to rural students in sub-Saharan Africa. 250+ lamps distributed, 20+ AI tutor beta testers.",
+      "Prototype for solar lighting and STEM tutoring in rural communities; field outcomes remain unverified.",
     images: ["/og-image.png"],
     creator: "@solarstemai",
     site: "@solarstemai",

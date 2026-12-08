@@ -4,10 +4,16 @@ on:
   pull_request:
     paths:
       - "public/readme/solar-stem-system.svg"
+      - "components/**"
+      - "app/**"
+      - "README.md"
       - ".github/workflows/adaptive-visual-audit.yml"
   push:
     paths:
       - "public/readme/solar-stem-system.svg"
+      - "components/**"
+      - "app/**"
+      - "README.md"
       - ".github/workflows/adaptive-visual-audit.yml"
 
 jobs:
@@ -30,4 +36,24 @@ jobs:
           assert 'filter:invert' not in text.replace(' ', '').lower()
           assert '<image' not in text.lower(), 'Scientific master must remain native vector SVG'
           print('Adaptive Solar+STEM SVG: PASS')
+          PY
+
+      - name: Verify scientific evidence boundaries in source
+        run: |
+          python - <<'PY'
+          from pathlib import Path
+          impact = Path("components/impact-metrics.tsx").read_text()
+          hero = Path("components/hero.tsx").read_text()
+          faq = Path("components/faq.tsx").read_text()
+          about = Path("app/about/page.tsx").read_text()
+          layout = Path("app/layout.tsx").read_text()
+          assert "Field outcomes are not verified" in impact
+          assert "not an achieved count" in impact
+          assert all(x not in impact for x in ("85%", "90%", "95%", "+3 hrs/day", "8+ hrs"))
+          assert hero.count("(unverified)") == 2
+          assert "not achieved count" in hero
+          assert "No verified three-day autonomy" in faq
+          assert "participation and feedback are unverified" in about
+          assert "field outcomes remain unverified" in layout
+          print("Static scientific presentation checks passed; no field outcome or application build certified.")
           PY

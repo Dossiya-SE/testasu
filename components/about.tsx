@@ -92,8 +92,7 @@ export function About() {
               <div>
                 <h4 className="text-lg font-semibold mb-2">Measure What Matters</h4>
                 <p className="text-muted-foreground">
-                  Success is measured by improved STEM test scores and increased study hours. We track real educational
-                  outcomes, not just technology adoption.
+                  The proposed evaluation measures STEM assessment changes and study hours, alongside adoption. Educational benefit has not been established.
                 </p>
               </div>
             </div>

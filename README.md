@@ -30,13 +30,13 @@ but the current repository implements the **interface**, not a validated learnin
 
 The interface contains counters such as **250+ lamps**, **20+ testers** and a **1,000-student goal**. Until linked to auditable records, the first two are treated as **prototype presentation content** and the last as a goal—not observed program outcomes.
 
-A defensible impact estimate requires an explicit comparison design, e.g.
+A causal impact estimate requires a defined population, outcome and intervention, e.g. the average potential-outcome contrast
 
 ```math
-\Delta=E[Y\mid intervention]-E[Y\mid counterfactual],
+\Delta=\mathbb E[Y(1)-Y(0)],
 ```
 
-with baseline, denominator, follow-up, attrition and confounding controls.
+Its identification requires a justified study design and assumptions; the observed difference between intervention and comparison groups is not automatically causal. Document baseline, sample, follow-up, attrition and confounding.
 
 ## Software gate
 

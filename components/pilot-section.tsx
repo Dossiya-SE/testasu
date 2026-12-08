@@ -13,8 +13,7 @@ export function PilotSection() {
           </Badge>
           <h2 className="text-3xl sm:text-4xl font-bold mb-6 text-balance">Join Our Growing Community</h2>
           <p className="text-xl text-muted-foreground max-w-3xl mx-auto text-pretty">
-            Starting in rural Benin with 250+ solar lamps distributed and AI tutor prototype testing underway. Ready to
-            expand across sub-Saharan Africa.
+            The proposed pilot focuses on rural Benin. Expansion depends on verified feasibility and evaluation results.
           </p>
         </div>
 
