@@ -17,10 +17,7 @@ export function FAQ() {
               How does the solar-powered system work in areas with limited sunlight?
             </AccordionTrigger>
             <AccordionContent className="text-muted-foreground">
-              Our systems include high-capacity battery storage that can power the AI tutoring devices for up to 3 days
-              without direct sunlight. We also use highly efficient solar panels that can generate power even in cloudy
-              conditions. For areas with extremely limited sunlight, we provide hybrid systems that can supplement with
-              minimal grid power while still maintaining a 90%+ renewable energy ratio.
+              Battery autonomy and renewable-energy share are design objectives. They depend on measured load, local irradiance, storage capacity, and losses. No verified three-day autonomy or renewable-share result is established in this repository.
             </AccordionContent>
           </AccordionItem>
 
@@ -90,11 +87,7 @@ export function FAQ() {
               How do you measure the environmental impact of the program?
             </AccordionTrigger>
             <AccordionContent className="text-muted-foreground">
-              We track multiple environmental metrics including total renewable energy generated, carbon emissions
-              avoided compared to traditional educational methods, and the educational impact on environmental
-              awareness. Each installation includes monitoring systems that measure energy production, consumption, and
-              efficiency. We publish quarterly impact reports and work with third-party organizations to verify our
-              environmental claims and continuously improve our sustainability practices.
+              The proposed evaluation would measure energy production and consumption, estimate emissions against a documented baseline, and assess learning outcomes. Monitoring records, impact reports and independent verification are not established here.
             </AccordionContent>
           </AccordionItem>
         </Accordion>
