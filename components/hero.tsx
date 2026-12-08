@@ -138,7 +138,7 @@ export function Hero() {
                     {lampsCount}+
                   </div>
                 </div>
-                <div className="text-white/80 font-medium">Solar Lamps Distributed</div>
+                <div className="text-white/80 font-medium">Illustrative lamp count (unverified)</div>
               </motion.div>
 
               <motion.div
@@ -152,7 +152,7 @@ export function Hero() {
                     {testersCount}+
                   </div>
                 </div>
-                <div className="text-white/80 font-medium">AI Tutor Beta Testers</div>
+                <div className="text-white/80 font-medium">Illustrative tester count (unverified)</div>
               </motion.div>
 
               <motion.div
@@ -166,7 +166,7 @@ export function Hero() {
                     {goalCount.toLocaleString()}
                   </div>
                 </div>
-                <div className="text-white/80 font-medium">Students Goal</div>
+                <div className="text-white/80 font-medium">Student target (not achieved count)</div>
               </motion.div>
             </motion.div>
           </motion.div>
